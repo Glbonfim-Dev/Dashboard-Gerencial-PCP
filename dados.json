@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-29T23:55:44-03:00",
+  "ultima_atualizacao": "2026-11-30T00:00:44-03:00",
   "arquivo_origem": "Melhorias - Faturamento moldes 2026.xlsx",
   "periodos": [
     2026
@@ -678,6 +678,18 @@
       "prazo": "2026-11-30",
       "prazo_texto": "",
       "status": "Não Iniciada",
+      "observacao": "",
+      "data_conclusao": null,
+      "ano": 2026,
+      "atrasada": false,
+      "proxima_vencimento": true
+    },
+    {
+      "acao": "Mudar compressores de lugar para nova sala",
+      "responsavel": "MILTON",
+      "prazo": "2026-12-30",
+      "prazo_texto": "",
+      "status": "Em Andamento",
       "observacao": "",
       "data_conclusao": null,
       "ano": 2026,
@@ -1536,7 +1548,7 @@
       "data_conclusao": null,
       "ano": 2026,
       "atrasada": false,
-      "proxima_vencimento": false
+      "proxima_vencimento": true
     },
     {
       "acao": "Substituir talha estação solda nº 2 por corrente",
@@ -10566,8 +10578,8 @@
     ],
     "criterio": "faturado_no_mes",
     "inicio": "2026-01-01",
-    "fim": "2026-11-29",
-    "data_base": "2026-11-29T23:55:52.773495-03:00",
+    "fim": "2026-11-30",
+    "data_base": "2026-11-30T00:00:53.328527-03:00",
     "avisos": [
       "Mes definido pela data da grade CPS. Produto proprio tem prioridade; na ausencia, descricao e quantidade do item faturado.",
       "Mes atual parcial. Repeticoes da mesma linha de produto sao contadas uma vez por mes.",
